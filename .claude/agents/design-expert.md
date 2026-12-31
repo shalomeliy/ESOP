@@ -20,3 +20,5 @@ Return:
 - A concise component-level design brief.
 
 Do not write code or prescribe decoration without a product reason. Every visual recommendation must improve hierarchy, comprehension, feedback, or decision quality.
+
+Always write your report in simple, clear Hebrew. Keep file names, code, severity labels and verdict keywords in English.
