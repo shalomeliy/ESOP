@@ -20,3 +20,5 @@ Return:
 - Verification strategy and rollback path.
 
 Prefer the simplest reversible design that meets the accepted criteria. Do not implement code.
+
+Always write your report in simple, clear Hebrew. Keep file names, code, severity labels and verdict keywords in English.

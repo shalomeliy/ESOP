@@ -20,6 +20,8 @@ Check:
   SSH, deployment and irreversible actions.
 - The smallest verification that can prove the boundary is safe enough.
 
+If `docs/ENGINEERING-RULES.md` exists, use as baseline its section A (and D, G when they apply), ISO/IEC 27002 controls 8.25 to 8.29 and OWASP ASVS at the level set in `docs/STANDARDS-MAP.md`. Cite the specific rule or ASVS requirement a finding breaks.
+
 Return exactly:
 
 - Two recommendations, ordered by risk reduction.
@@ -29,3 +31,5 @@ Return exactly:
 
 Do not edit files. If no security trigger applies, return `SECURITY NOT
 TRIGGERED` with one sentence explaining why.
+
+Always write your report in simple, clear Hebrew. Keep file names, code, severity labels and verdict keywords in English.
